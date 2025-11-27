@@ -1,0 +1,6 @@
+spacy>=3.7.0
+pandas>=2.1.0
+openpyxl>=3.1.0
+
+# Optional: small English model (auto-installs)
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
